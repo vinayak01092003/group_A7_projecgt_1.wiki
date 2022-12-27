@@ -15,8 +15,32 @@
 
 
 
+
 ## CONCEPT 0.1
 In the above concept we are making an automatic door open and close system. Here we are using the servo motor which is connected to the door were it helps to open door and close automatically.we are using ir sensor which is used as motion sensor which gives indication to open and close door ,and we are also using aurdino which is use to upload  coding to the physical board and ir sensor and servo motor both are connected to the aurdino board. aurdino board is connected to bread board. 
+##  4.Concept selection
+## 4.1 Objectives with weightages.
 
+|sl.no|Objective|weightage|
+|-----|---------|---------|
+|1.|Aesthetic|4|
+|2|Weight|5|
+|3|cost|6|
+|4|Installation|8|
+|5|Maintanence|7|
+|6|Ease to use|8|
+
+## 4.2 Pugh chart
+|Objective|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|
+|---------|---------|---------|---------|---------|---------|
+|Asethetic|4|Datum|-|--|+|
+|Weight|4|Datum|+|+|--|
+|Cost|6|Datum|-|-|--|
+|Installation|8|Datum|-|-|+|
+|Maintanence|7|Datum|0|--|0|
+|Ease to use|6|Datum|+|0|-|
+|+ score|||10|4|10|
+|- score|||18|36|26|
+|Total Score|||-8|-32|-16|
 
 

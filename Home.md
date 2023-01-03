@@ -17,7 +17,7 @@
 
 
 ## CONCEPT 0.1
-In the above concept we are making an automatic door open and close system. Here we are using the servo motor which is connected to the door were it helps to open door and close automatically.we are using ir sensor which is used as motion sensor which gives indication to open and close door ,and we are also using aurdino which is use to upload  coding to the physical board and ir sensor and servo motor both are connected to the aurdino board. aurdino board is connected to bread board. 
+In the above concept we are making an automatic door open and close system. Here we are using the servo motor which is connected to the door were it i use in mechanism and helps to open door and close door  automatically.And we are using the ir sensor which is attached near door handle which is used as motion sensor which gives indication to open and close door ,and we are also using aurdino which is use to upload computer code to the physical board where it gives commands and ir sensor is connected to aurdino and servo motor also  connected to the aurdino board. and connections are done by uing breadboard.were are using breadboard because we can make more connections in board. 
 ##  4.Concept selection
 ## 4.1 Objectives with weightages.
 

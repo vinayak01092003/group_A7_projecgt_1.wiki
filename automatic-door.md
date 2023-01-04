@@ -41,5 +41,8 @@ Sub-System 3|Sub-system 2|Sub-System 1|
 ------------|------------|------------|
 Data Interaction|||
 Spatial Interaction|||
-Energy Intercation|||
+Energy Intercation||
+
+
+
 

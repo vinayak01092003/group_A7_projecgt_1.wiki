@@ -12,6 +12,13 @@ sl.no|sub function|Means01|Means02|Means03|Means04|
 8| Wires (used for connections)|<img src="https://user-images.githubusercontent.com/120010206/210360058-c6df6d2c-6c3a-4168-81cf-76e139f78bf6.png" height="100" width="100"/>|<img src="https://user-images.githubusercontent.com/120010206/210366027-64d2ac15-59ab-4e08-ab49-8392ea4ca779.png"  height="100" width="100"/>|
 
 ## Sub Functions List
+Sl.No|Sub-Functions
+-----|-------------|
+1|Operation Unit|
+2|Energy Generation unit
+3|Energy Utilization Unit|
+
+## Interaction Details 
 
 Sub-System 1|Sub-system 2|Sub-System 3|
 ------------|------------|------------|
@@ -19,7 +26,8 @@ Data Interaction|||
 Spatial Interaction|||
 Energy Intercation|||
 
-## Sub Functions List
+
+
 
 Sub-System 2|Sub-system 1|Sub-System 2|
 ------------|------------|------------|
@@ -27,7 +35,7 @@ Data Interaction|||
 Spatial Interaction|||
 Energy Intercation|||
 
-## Sub Functions List
+
 
 Sub-System 3|Sub-system 2|Sub-System 1|
 ------------|------------|------------|

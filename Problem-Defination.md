@@ -90,5 +90,5 @@ T
 |1.| it should be a automatic door opem and close system, and manually control able door system|
 |2.| the door has to  open automatically when a person or a vehicle approach the door at certain dis…
 
- #Problem Definition
+ 
   The automatic door open and close system must be user friendly the door has to open automatically when a person or a vehicle approach the door at certain distance and has to close when a person or a car gets inside ,it should be include IR sensor of range 20m and must be under 3500 INR and completed by 4 months and it should work both day and night without any interruption range of the IR sensor or motion sensor has to adjusted based on the area requirements

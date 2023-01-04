@@ -19,3 +19,19 @@ Data Interaction|||
 Spatial Interaction|||
 Energy Intercation|||
 
+## Sub Functions List
+
+Sub-System 2|Sub-system 1|Sub-System 2|
+------------|------------|------------|
+Data Interaction|||
+Spatial Interaction|||
+Energy Intercation|||
+
+## Sub Functions List
+
+Sub-System 3|Sub-system 2|Sub-System 1|
+------------|------------|------------|
+Data Interaction|||
+Spatial Interaction|||
+Energy Intercation|||
+

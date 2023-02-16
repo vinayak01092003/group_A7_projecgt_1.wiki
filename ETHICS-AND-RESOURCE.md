@@ -17,7 +17,7 @@ SL.NO|COMPONENTS|QUANTITY|IMAGES|
 # MOTOR SELECTION
 ## MASS CALCULATION
 
-# MASS OF SERVO MOTOR
+### MASS OF SERVO MOTOR
 10gms
 
 # MASS OF DOOR
@@ -63,6 +63,17 @@ THEREFORE T=0.0185424 * 1.5
 |T=0.0278136kgcm|
 |---------------| 
 
-# ADAPTOR SELECTION
+## ADAPTOR SELECTION
+SL.NO|COMPONENTS|VOLTAGE|QUANTITY|C|TOTAL C|
+-----|----------|------|--------|-|-------|
+|1|SERVO MOTOR|5|1|650A|650A|
+|2|IR SENSOR|5|2|100MA|200MA|
+|3|AURDINO|5|1|400MA|400MA|
 
-|VOLTAGE|QUANTIT|
+=1250ma * 1.5
+
+total = 1875ma
+
+select the adapter of 5V/12V
+                      
+                     =2ma

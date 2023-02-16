@@ -12,4 +12,57 @@ SL.NO|COMPONENTS|QUANTITY|IMAGES|
 3|BREADBOARD|1|<img src="https://user-images.githubusercontent.com/120010206/210358670-26a229af-29e5-4f9e-bc6e-fbf12fa17379.png" height="100" width="100"/>|
 4|SERVO MOTOR|1|<img src="https://user-images.githubusercontent.com/120010206/210354180-1f4b6cde-551f-44b2-aedb-b8c6e8a47806.png" height="100" width="100"/>|
 5|CLAMPS|4|
-6|
+
+
+# MOTOR SELECTION
+## MASS CALCULATION
+
+# MASS OF SERVO MOTOR
+10gms
+
+# MASS OF DOOR
+=(L=73mm,W=4mm,H=126mm)
+
+VOLUME=(73*4*126)mm
+
+VOLUME=36,792mm^3
+
+VOLUME=36.792cm^3
+
+MASS=density * volume
+     density of a foam=0.42g/cm^3
+
+MASS=0.42 * 36.792cm^3
+    =15.452gms=0.015452kg
+
+|MASS=0.015452kg|
+|---------------|
+
+# LOAD ON SINGLE SERVO MOTOR
+=0.015452kg
+
+NOW, T=f * r
+     
+     F=mg
+     
+     F=m
+     
+     F=0.015452 * 0.4
+    
+|F=0.0061808|
+|-----------|
+
+T=f * r
+
+=0.0061808 * 3cm
+
+T=0.0185424,SOF=1.5
+
+THEREFORE T=0.0185424 * 1.5
+
+|T=0.0278136kgcm|
+|---------------| 
+
+# ADAPTOR SELECTION
+
+|VOLTAGE|QUANTIT|

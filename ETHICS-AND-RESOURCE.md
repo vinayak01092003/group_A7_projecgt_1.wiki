@@ -23,7 +23,7 @@ SL.NO|COMPONENTS|QUANTITY|IMAGES|
 10gms
 
 # MASS OF DOOR
-=(L=73mm,W=4mm,H=126mm)
+=(H=73mm,T=4mm,W=126mm)
 
 VOLUME=(73*4*126)mm
 

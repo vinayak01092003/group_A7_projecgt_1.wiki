@@ -68,9 +68,9 @@ THEREFORE T=0.0185424 * 1.5
 ## ADAPTOR SELECTION
 SL.NO|COMPONENTS|VOLTAGE|QUANTITY|C|TOTAL C|
 -----|----------|------|--------|-|-------|
-|1|SERVO MOTOR|5|1|650A|650A|
-|2|IR SENSOR|5|2|100MA|200MA|
-|3|AURDINO|5|1|400MA|400MA|
+|1|SERVO MOTOR|5|1|650ma|650ma|
+|2|IR SENSOR|5|2|100ma|200ma|
+|3|AURDINO|5|1|400ma|400ma|
 
 =1250ma * 1.5
 
@@ -78,4 +78,4 @@ total = 1875ma
 
 select the adapter of 5V/12V
                       
-                     =2ma
+                     =2a
